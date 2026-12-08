@@ -136,8 +136,7 @@ Citizens submit complaints and get a unique **Tracking ID**; admins manage statu
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sadiya-siddiqui&show_icons=true&theme=tokyonight&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadiya-siddiqui&layout=compact&theme=tokyonight" alt="top languages" />
+
 </p>
 
 <p align="center">
@@ -145,8 +144,7 @@ Citizens submit complaints and get a unique **Tracking ID**; admins manage statu
 </p>
 
 ```bash
-# Run this in your terminal for good vibes 😎
-echo "Keep building. Keep shipping. Don't stop."
+ "Keep building. Keep shipping. Don't stop."
 ```
 
 ⭐ If you read this far: let's build something impactful together. Reach out on [LinkedIn](https://www.linkedin.com/in/sadiya-shekh-siddiqui) or [email](mailto:siddiquisadiya874@gmail.com). ⭐
