@@ -34,6 +34,7 @@ I'm a Computer Science undergraduate who loves turning ideas into working produc
   <a href="mailto:siddiquisadiya874@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/sadiya-siddiqui"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.fiverr.com/s/1EbYpLz"><img src="https://img.shields.io/badge/FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a>
+  <a href="https://discord.com/users/1482783503052574770"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
 
 ---
